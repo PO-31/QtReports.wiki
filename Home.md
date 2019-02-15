@@ -1,1 +1,184 @@
-Welcome to the QtReports wiki!
+#  Добро пожаловать на страницу.
+## Состав команды:
+Руководитель проекта: [Федосеев Андрей Анатольевич](https://github.com/faaswdepkhab).
+
+***
+## Первый состав
+
+### Первая бригада
+Бригада разработки.
+Участники: 
+* [Тимошко Андрей](https://github.com/LancerX0);
+* [Красильников Евгений](https://github.com/MrXamster);
+* [Тусикова Ангелина](https://github.com/4liceTus).
+
+Основные задачи:
+* Разработка проекта QtReports и сопутствующих программных модулей;
+* Исправление багов и логических ошибок ПО;
+* Документация исходного кода.
+
+### Вторая бригада
+Бригада документооборота.
+Участники: 
+* [Назаренко Светлана](https://github.com/svetlana20161995);
+* [Добровинская Маргарита](https://github.com/QMargo);
+* [Бочаров Антон](https://github.com/Nexus0o);		
+* [Коробий Александр](https://github.com/Zilibobish).
+
+Основные задачи:
+* Запись регулярных собраний;
+* Ведение Wiki-раздела проекта на сайте github.com;
+* Редакция ранней документации.
+
+### Третья бригада
+Тестировщики проекта: 
+* [Бушина Виктория](https://github.com/VikkiV);
+* [Филиппов Алексей](https://github.com/iceunity);
+* [Москалева Валерия](https://github.com/ITreffI).
+
+Основные задачи:
+* Прямое ручное тестирование новых программных компонент;
+* Написание тестов покрытия кода;
+* Написание демонстрационных примеров.
+
+### Собрания команды
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (9 февраля 2017)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) (15 февраля 2017)
+* [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) (22 февраля 2017)
+* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) (28 февраля 2017)
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Fifth-briefing) (1 марта 2017)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Sixth-briefing) (14 марта 2017)
+* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Seventh-briefing) (15 марта 2017)
+* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/Eighth-briefing) (22 марта 2017)
+* [Девятое собрание](https://github.com/PO-31/QtReports/wiki/Ninth-briefing) (28 марта 2017)
+* [Десятое собрание](https://github.com/PO-31/QtReports/wiki/Tenth--briefing) (29 марта 2017)
+* [Одиннадцатое собрание](https://github.com/PO-31/QtReports/wiki/Eleventh-briefing) (5 апреля 2017)
+* [Двенадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twelfth-briefing) (11 апреля 2017)
+
+***
+
+## Второй состав
+
+### Первая бригада
+Бригада разработки.
+Участники: 
+* [Бондаренко Сергей](https://github.com/Sergey96);
+* [Мазенкина Надежда](https://github.com/Nadine1996).
+
+Основные задачи:
+* Разработка проекта QtReports и сопутствующих программных модулей;
+* Исправление багов и логических ошибок ПО;
+* Документация исходного кода.
+
+### Вторая бригада
+Бригада документооборота.
+Участники: 
+* [Лыгин Иван](https://github.com/layt43);
+* [Айтеев Максим](https://github.com/aitevv);
+* [Пархоменко Игорь](https://github.com/IgParhom).
+
+Основные задачи:
+* Запись регулярных собраний;
+* Ведение Wiki-раздела проекта на сайте github.com;
+* Редакция ранней документации.
+
+### Третья бригада
+Тестировщики проекта: 
+* [Гибадулин Владимир](https://github.com/vovagib);
+* [Калужских Григорий](https://github.com/feinth);
+* [Петов Семен](https://github.com/BloodFlor).
+
+Основные задачи:
+* Прямое ручное тестирование новых программных компонент;
+* Написание тестов покрытия кода;
+* Написание демонстрационных примеров.
+
+### Собрания команды
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/Thirteenth-briefing) (09 февраля 2018)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Fourteenth-briefing) (12 февраля 2018)
+* [Третье собрание](https://github.com/PO-31/QtReports/wiki/Fifteenth-briefing) (16 февраля 2018)
+* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Sixteenth-briefing) (19 февраля 2018)
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Seventeenth-briefing) (26 февраля 2018)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Eighteenth-briefing) (2 марта 2018)
+* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Nineteenth-briefing) (5 марта 2018)
+* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/Twentieth-briefing) (9 марта 2018)
+* [Девятое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-first-briefing) (12 марта 2018)
+* [Десятое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-second-briefing) (16 марта 2018)
+* [Одиннадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-third-briefing) (19 марта 2018)
+* [Двенадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-fourth-briefing) (23 марта 2018)
+* [Тринадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-fifth-briefing) (26 марта 2018)
+* [Четырнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-sixth-briefing) (30 марта 2018)
+* [Пятнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-seventh-briefing) (2 апреля 2018)
+* [Шестнадцатое собрание](https://github.com/PO-31/QtReports/wiki/twenty-eighth-briefing) (6 апреля 2018)
+* [Семнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-ninth-briefing) (13 апреля 2018)
+
+***
+
+## Третий состав
+
+### Первая бригада
+Бригада разработки.
+Участники: 
+* [Мазманян Виктория](https://github.com/cantario);
+* [Краев Александр](https://github.com/kraevaleks);
+* [Павлюченко Илья](https://github.com/nonepostlife).
+
+Основные задачи:
+* Разработка проекта QtReports и сопутствующих программных модулей;
+* Исправление багов и логических ошибок ПО;
+* Документация исходного кода.
+
+### Вторая бригада
+Бригада документации.
+Участники: 
+* [Бальченко Екатерина](https://github.com/kateBalchenko);
+* [Кан Маргарита](https://github.com/margaritakan);
+* [Выползов Александр](https://github.com/gooodliker).
+
+Основные задачи:
+* Протоколирование регулярных собраний;
+* Ведение Wiki-раздела проекта на сайте github.com;
+* Редакция ранней документации;
+* Перевод документации на английский язык.
+
+### Третья бригада
+Бригада тестирования: 
+* [Денисова Дарья](https://github.com/iampingving);
+* [Роженцева Милена](https://github.com/MilaLtk);
+* [Князев Александр](https://github.com/zot7771997);
+* [Ильин Максим](https://github.com/NatairAnkrat).
+
+Основные задачи:
+* Прямое ручное тестирование новых программных компонент;
+* Написание тестов покрытия кода;
+* Написание демонстрационных примеров.
+
+
+### Четвертая бригада
+Бригада технической поддержки: 
+* [Христосенко Александр](https://github.com/drclaws);
+* [Бочаров Антон](https://github.com/Nexus0o).
+
+Основные задачи:
+* Настройка проекта;
+* Помощь в решении возникающих проблем при использовании стороннего ПО.
+
+### Собрания команды
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/12.02.2019-(1)) (12.02.2019)
+
+***
+
+### Диаграмма классов
+
+![](https://github.com/PO-31/QtReports/blob/docs/img/ClassDiagram_v1.0.jpg)
+
+***
+
+## Описание тегов для генерации отчетов.
+
+* [Теги](https://github.com/PO-31/QtReports/wiki/Tags)
+
+## Дополнительная информация
+* [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/Instruments)
+* [Документы](https://github.com/PO-31/QtReports/tree/master/doc)
+* [Сборка под QT и Visual Studio](https://github.com/PO-31/QtReports/wiki/Assembling-under-the-QT-and-Visual-Studio)
