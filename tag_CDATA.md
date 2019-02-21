@@ -10,15 +10,15 @@ CDATA - это часть содержания элемента, которая 
 
 ## Пример использования
 
-`<sender>Jonh Smith</sender>` 
+     `<sender>Jonh Smith</sender>` 
 
 открывающий и закрывающий теги "sender" будут интерпретированы как разметка. Однако, если записать ее так:
 
-`<![CDATA[<sender>John Smith</sender>]]>`
+     `<![CDATA[<sender>John Smith</sender>]]>`
 
 , то этот код будет интерпретирован так же, как если бы было записано:
 
-&lt;sender&gt;John Smith&lt;/sender&gt;
+      &lt;sender&gt;John Smith&lt;/sender&gt;
 
 Таким образом, теги `sender` будут восприниматься так же, как "Jihn Smith", то есть как текст.
  
