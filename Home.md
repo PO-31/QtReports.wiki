@@ -173,15 +173,16 @@
 * Помощь в решении возникающих проблем при использовании стороннего ПО.
 
 ### Собрания команды
-* [Первое собрание](https://github.com/PO-31/QtReports/wiki/12.02.2019-(1)) (12.02.2019)
-* [Второе собрание](https://github.com/PO-31/QtReports/wiki/15.02.2019-(1)) (15.02.2019)
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/12.02.2019) (12.02.2019)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/15.02.2019) (15.02.2019)
+* [Третье собрание](https://github.com/PO-31/QtReports/wiki/22.02.2019) (22.02.2019)
 
 
 </details>
 
 ## Диаграмма классов
 
-![](https://github.com/PO-31/QtReports/blob/docs/ClassDiagram_v1.0.jpg)
+![](https://github.com/PO-31/QtReports/blob/gh-pages/ClassDiagram_v1.0.jpg)
 
 ***
 
