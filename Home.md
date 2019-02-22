@@ -182,7 +182,7 @@
 
 ***
 
-[История изменений проекта](https://github.com/PO-31/QtReports/wiki/table_BugsTestTeam)
+[История изменений проекта](https://github.com/PO-31/QtReports/wiki/table_ChangeStory)
 
 ***
 
