@@ -194,7 +194,7 @@
 
 ## Описание тегов для генерации отчетов.
 
-* [Теги](https://github.com/PO-31/QtReports/wiki/Tags)
+* [Теги](https://github.com/PO-31/QtReports/wiki/Tag)
 
 ## Дополнительная информация
 * [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/Instruments)
