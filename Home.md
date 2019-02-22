@@ -180,6 +180,12 @@
 
 </details>
 
+***
+
+[История изменений проекта](https://github.com/PO-31/QtReports/wiki/table_BugsTestTeam)
+
+***
+
 ## Диаграмма классов
 
 ![](https://github.com/PO-31/QtReports/blob/gh-pages/ClassDiagram_v1.0.jpg)
