@@ -75,27 +75,27 @@
 |1
 |Переработаны сценарии и конфигурация Travis CI, теперь Travis CI использует Qt 5.12. 
 |Готово
-|[Христосенко](https://github.com/drclaws)
+|Христосенко
 |-
 |2
 |Стандарт языка C++ изменен на c++14.
 |Готово
-|[Христосенко](https://github.com/drclaws)
+|Христосенко
 |-
 |3
 |Заголовочные файлы теперь отделены от исходников и находятся в каталоге «include».
 |Готово
-|[Христосенко](https://github.com/drclaws)
+|Христосенко
 |-
 |4
 |Название библиотеки изменено с "qtreportslib" на "qtreports". Тестовое приложение также переименовано на «qtreports-tests». Примечание: программы, скомпилированные со старой версией библиотеки, не будут работать с новой из-за переименования. Для их использования, нужно перекомпилировать их заново с новым названием библиотеки.
 |Готово
-|[Христосенко](https://github.com/drclaws)
+|Христосенко
 |-
 |5
-|Добавлена интеграция с [Codacy.com](https://www.codacy.com/app/drclaws/QtReports?utm_source=github.com&utm_medium=referral&utm_content=PO-31/QtReports&utm_campaign=Badge_Grade). На главной странице репозитория добавлен новый значок «Качество кода». Значок "Coverage" также был добавлен с использованием [covbadger](https://github.com/imsky/covbadger) с некоторыми [изменениями](https://github.com/drclaws/covbadger).
+|Добавлена интеграция с www.codacy.com. На главной странице репозитория добавлен новый значок «Качество кода». Значок "Coverage" также был добавлен с использованием covbadger (https://github.com/imsky/covbadger) с некоторыми изменениями (https://github.com/drclaws/covbadger).
 |Готово
-|[Христосенко](https://github.com/drclaws)
+|Христосенко
 |-
 |6
 |
