@@ -97,7 +97,7 @@
 |
 |-
 |16
-|sample.groupheader.qreport; sample.image.qreport; sample.manual.qreport; sample.rectangle.qreport; main.db; При конвертации репорта в PDF, показывается всплывающее окно с сообщением "Error", которое больше ничего не сообщает, однако пустой PDF файл создается.
+|sample.groupheader.qreport; sample.image.qreport; sample.manual.qreport; sample.rectangle.qreport; sample.variable.qreport; main.db; При конвертации репорта в PDF, показывается всплывающее окно с сообщением "Error", которое больше ничего не сообщает, однако пустой PDF файл создается.
 |Не исправлено
 |Ильин
 |
