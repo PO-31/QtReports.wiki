@@ -35,4 +35,4 @@
 
 <[textField](https://github.com/PO-31/QtReports/wiki/textField-tag)>
 
-<[GraficElement](https://github.com/PO-31/QtReports/wiki/Graphic-Elements-tag)>
+<[graficElement](https://github.com/PO-31/QtReports/wiki/Graphic-Elements-tag)>
