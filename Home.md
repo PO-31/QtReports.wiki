@@ -197,6 +197,6 @@
 * [Теги](https://github.com/PO-31/QtReports/wiki/Tag)
 
 ## Дополнительная информация
-* [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/Instruments)
+* [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/doc_Instruments)
 * [Документы](https://github.com/PO-31/QtReports/tree/master/doc)
-* [Сборка под QT и Visual Studio](https://github.com/PO-31/QtReports/wiki/Assembling-under-the-QT-and-Visual-Studio)
+* [Сборка под QT и Visual Studio](https://github.com/PO-31/QtReports/wiki/doc_Assembling-under-the-QT-and-Visual-Studio)
