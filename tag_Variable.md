@@ -75,27 +75,13 @@
 
 ## Пример использования
 
-`<variable name="sumAbsenceByDiscipline" class="Integer" resetType="Group" resetGroup="Discipline" calculation="Sum">`
+    <variable name="sumAbsenceByDiscipline" class="Integer" resetType="Group" resetGroup="Discipline" calculation="Sum">
+        <variableExpression><![CDATA[$F{absence}]]></variableExpression>
+        <initialValueExpression><![CDATA[0]]></initialValueExpression>
+    </variable>
 
-    `<variableExpression><![CDATA[$F{absence}]]></variableExpression>`
-
-    `<initialValueExpression><![CDATA[0]]></initialValueExpression>`
-`</variable>`
-    
-`<variable name="sumAbsenceByName" class="Integer" resetType="Group" resetGroup="Student name" calculation="Sum">`
-
-    `<variableExpression><![CDATA[$F{absence}]]></variableExpression>`
-
-    `<initialValueExpression><![CDATA[0]]></initialValueExpression>`
-
-`</variable>`
-
- `<textField>`
-
-    `<reportElement x="396" y="0" width="159" height="34"/>`
-
-    `<textElement verticalAlignment="Middle"/>`
-
-    `<textFieldExpression><![CDATA[$V{sumAbsenceByDiscipline}]]></textFieldExpression>`
-
-`</textField>`
+    <textField>
+        <reportElement x="396" y="0" width="159" height="34"/>
+        <textElement verticalAlignment="Middle"/>
+        <textFieldExpression><![CDATA[$V{sumAbsenceByDiscipline}]]></textFieldExpression>
+    </textField>`
