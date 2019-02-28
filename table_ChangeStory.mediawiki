@@ -85,13 +85,19 @@
 |
 |-
 |14
-|sample.ellipse.qreport; sample.groupheader.qreport; sample.image.qreport; main.db; При конвертации репорта в PDF, показывается всплывающее окно с сообщением "Error in prepare db process: Query has not returned result", однако оно должно показываться раньше - при открытии БД. 
+|sample.ellipse.qreport; main.db; При конвертации репорта в PDF, показывается всплывающее окно с сообщением "Error in prepare db process: Query has not returned result", однако оно должно показываться раньше - при открытии БД. 
 |Не исправлено
 |Ильин
 |
 |-
 |15
 |sample.groupfooter.qreport; При открытии репорта происходит экстренное завершение программы.
+|Не исправлено
+|Ильин
+|
+|-
+|16
+|sample.groupheader.qreport; sample.image.qreport; sample.manual.qreport; main.db; При конвертации репорта в PDF, показывается всплывающее окно с сообщением "Error", которое больше ничего не сообщает, однако пустой PDF файл создается.
 |Не исправлено
 |Ильин
 |
