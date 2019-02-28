@@ -87,8 +87,25 @@ Image expression вводится с помощью элемента `<imageExpr
 * net.sf.jasperrepirt.engine.JRRenderable
 
 # Пример
+Пример использования с базой данных
 
-      <image>
-        <reportElement x="170" y="0" width="425" height="200" />
-        <imageExpression class="QString"><![CDATA[$F{image}]]></imageExpression>
-      </image>
+      <field name="imagedata" class="QImage" />
+      <detail>
+	   <band height="200">
+	      <image>
+		<reportElement x="300" y="0" width="160" height="160" />
+		<imageExpression class="QImage"><![CDATA[$F{imagedata}]]></imageExpression>
+	      </image>
+	   </band>
+      </detail>
+
+Пример использования с изображением из локальной файловой системы (не реализовано)
+
+      <detail>
+	   <band height="200">
+	      <image>
+		<reportElement x="300" y="0" width="160" height="160" />
+		<imageExpression class="QImage"><![CDATA[$F{"images/picture.jpg"}]]></imageExpression>
+	      </image>
+	   </band>
+      </detail>
