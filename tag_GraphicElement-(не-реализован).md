@@ -35,6 +35,6 @@
 * `<fill>` - определяет стиль фона графических элементов. В настоящее время поддерживает твердый стиль заливки, 
 который также стоит по умолчанию. Не является обязательным. Значение: `Solid`
 
-`<graphicElement stretchType(NoStretch) pen(None) fill(Solid) />`
+`<graphicElement stretchType="NoStretch" pen="None" fill="Solid" />`
 
 ## Примеры использования
