@@ -198,5 +198,5 @@
 
 ## Дополнительная информация
 * [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/doc_Instruments)
-* [Документы](https://github.com/PO-31/QtReports/tree/master/doc)
+* [Документы](https://github.com/PO-31/QtReports/wiki/doc)
 * [Сборка под QT и Visual Studio](https://github.com/PO-31/QtReports/wiki/doc_Assembling-under-the-QT-and-Visual-Studio)
