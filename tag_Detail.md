@@ -1,35 +1,22 @@
 # Detail (парный)
 
-Тег Detail - блок, который является "телом" отчета. В данном блоке содержится основная информация для каждой записи в источнике данных. Может содержать несколько блоков `<band>`.
+Тег `detail` - блок, который является "телом" отчета. В данном блоке содержится основная информация для каждой записи в источнике данных. Может содержать несколько блоков `<band>`.
 
 ## Примеры использования
 
 `<detail>`
-
     <band height="400">
-
       <staticText>
-
         <reportElement x="380" y="0" width="200" height="20" />
-
         <text><![CDATA[Тест !!]]></text>
-
       </staticText>
-
       <textField>
-
         <reportElement x="220" y="20" width="100" height="200" />
-
         <textFieldExpression class="QString">
-
           <![CDATA[$P{title}]]>
-
         </textFieldExpression>
-
       </textField>
-
     </band>
-
   `</detail>`
 
 ## Связанные теги
