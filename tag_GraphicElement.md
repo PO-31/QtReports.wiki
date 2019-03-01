@@ -38,3 +38,8 @@
 `<graphicElement stretchType="NoStretch" pen="None" fill="Solid" />`
 
 ## Примеры использования
+
+    <rect>
+        <reportElement mode="Opaque" x="5" y="60" width="782" height="80" forecolor="#000000"/>
+        <graphicElement pen="None" fill="Solid"/>
+    </rect>
