@@ -15,7 +15,6 @@
   };
 
 ## Пример использования
-
  <line>
 
         <reportElement x="100" y="0" width="1" height="100" style="Arial_Normal" />
