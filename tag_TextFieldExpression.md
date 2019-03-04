@@ -22,9 +22,8 @@
 `class` - класс для значений текстового поля.
 
 ## Пример использования
-
-      <textFieldExpression class="QString">
-
-          <![CDATA[$P{title}]]>
-
-      </textFieldExpression>
+```xml
+<textFieldExpression class="QString">
+    <![CDATA[$P{title}]]>
+</textFieldExpression>
+```
