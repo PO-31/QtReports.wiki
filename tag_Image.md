@@ -88,7 +88,7 @@ Image expression вводится с помощью элемента `<imageExpr
 
 # Пример
 Пример использования с базой данных
-
+```xml
       <field name="imagedata" class="QImage" />
       <detail>
 	   <band height="200">
@@ -98,9 +98,9 @@ Image expression вводится с помощью элемента `<imageExpr
 	      </image>
 	   </band>
       </detail>
-
+```
 Пример использования с изображением из локальной файловой системы (не реализовано)
-
+```xml
       <detail>
 	   <band height="200">
 	      <image>
@@ -109,3 +109,4 @@ Image expression вводится с помощью элемента `<imageExpr
 	      </image>
 	   </band>
       </detail>
+```
