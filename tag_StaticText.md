@@ -4,15 +4,13 @@
 
 ## Пример использования
 
-`<staticText>`
-
-        <reportElement x="20" y="20" width="250" height="20" />
-
-		<textElement textAlignment="Right" textVAlignment="Top" />
-
-        <text><![CDATA[$P{i am staticText}]]></text>
-
-`</staticText>`
+```xml
+<staticText>
+    <reportElement x="20" y="20" width="250" height="20" />
+        <textElement textAlignment="Right" textVAlignment="Top" />
+    <text><![CDATA[$P{i am staticText}]]></text>
+</staticText>
+```
 
 ## Связанные теги
 
