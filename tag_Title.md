@@ -4,23 +4,15 @@
 
 ## Пример использования
 
-<title>
-
-       <band>
-
-          <staticText>
-
-              <reportElement x="100" y="16" width="100" height="20"/>
-
-              <textElement verticalAlignment="Top" textAlignment="Right"/>
-
-              <text><![CDATA[Title]]></text>
-
-          </staticText>
-
-       </band>
-
-</title>
+    <title>
+        <band>
+            <staticText>
+                <reportElement x="100" y="16" width="100" height="20"/>
+                <textElement verticalAlignment="Top" textAlignment="Right"/>
+                <text><![CDATA[Title]]></text>
+            </staticText>
+        </band>
+    </title>
 
 ## Связанные теги
 
