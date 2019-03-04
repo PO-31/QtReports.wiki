@@ -85,46 +85,35 @@
 `</report>`
 
 * Вложенность тегов
+```xml
+<report>
+    <style />	
+    <title>
+        <band>
+            <staticText>
+                <reportElement />
+                <textElement />
+                <text></text>
+            </staticText>
+        <band>
+    </title>
 
-`<report>`
-
-	<style />	
- 
-	<title>
-
-		<band>
-
-			<staticText>
-
-				<reportElement />
-
-	    			<textElement />
-
-	   			<text></text>
-
-			</staticText>
-
-		<band>
-
-	</title>
-
-	<detail>
-
-		<band>
-
-			<staticText>
-
-				<reportElement />
-
-	    			<textElement />
-
-	   			<text></text>
-
-			</staticText>
-
-		<band>
-
-	</detail>
-
-`</report>`
-
+    <detail>
+        <band>
+            <staticText>
+                <reportElement />
+                <textElement />
+                <text></text>
+            </staticText>
+	    <textField>
+	        <textElement >
+	        <reportElement  />
+	        <textFieldExpression class="">
+                    <![CDATA[$F{}]]>
+                </textFieldExpression>
+	        </textElement>
+            </textField>
+        <band>
+    </detail>
+</report>
+```
