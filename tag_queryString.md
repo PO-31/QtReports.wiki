@@ -12,17 +12,13 @@
  `$P{paramName}`
 
 Эти параметры используются как обычные параметры, используя следующий синтаксис:
-
-`<queryString>`
-
-`<!CDATA[`
-
-`SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry`
-
-`]]>`
-
-`</queryString>`
-
+```xml
+<queryString>
+    <!CDATA[
+    SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
+    ]]>
+</queryString>
+```
 ### Второй способ (Не реализован)
 
  `$P!{paramName}`
