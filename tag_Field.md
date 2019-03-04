@@ -14,7 +14,7 @@
 
  - `name` - название поля (тип - string).
 
- - class - класс значений поля (тип - string, Default: java.lang.String).
+ - `class` - класс значений поля (тип - string, Default: java.lang.String).
 
  - `name` - атрибут имени элемента <field> является обязательным. Это позволяет ссылаться на поле в отчете по названию.
 
@@ -38,17 +38,18 @@ FirstName varchar 50
 HireDate datetime 8
 
 Поля отчета следует указать следующим образом:
+```xml
+<field name="EmployeeID" class="Integer"/>
 
-`<field name="EmployeeID" class="Integer"/>`
+<field name="LastName" class="String"/>
 
-`<field name="LastName" class="String"/>`
+<field name="FirstName" class="String"/>
 
-`<field name="FirstName" class="String"/>`
+<field name="HireDate" class="Data"/>
 
-`<field name="HireDate" class="Data"/>`
+<field name="PersonName" class="String" isForPromting="true">
 
-`<field name="PersonName" class="String" isForPromting="true">`
+<fieldDescription>PERSON NAME</fieldDescription>
 
-`<fieldDescription>PERSON NAME</fieldDescription>`
-
-`</field>`
+</field>
+```
