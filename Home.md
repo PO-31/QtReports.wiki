@@ -128,8 +128,8 @@
 Участники: 
 * [Мазманян Виктория](https://github.com/cantario);
 * [Краев Александр](https://github.com/kraevaleks);
-* Шатанков Виталий;
-* Сегренев Илья.
+* [Шатанков Виталий](https://github.com/ViiSE);
+* [Сегренев Илья](https://github.com/greenisius).
 
 Основные задачи:
 * Разработка проекта QtReports и сопутствующих программных модулей;
@@ -156,7 +156,7 @@
 * [Князев Александр](https://github.com/zot7771997);
 * [Ильин Максим](https://github.com/NatairAnkrat);
 * [Павлюченко Илья](https://github.com/nonepostlife);
-* Коссе Игорь.
+* [Коссе Игорь](https://github.com/Lumenno).
 
 Основные задачи:
 * Прямое ручное тестирование новых программных компонент;
