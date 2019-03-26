@@ -180,6 +180,7 @@
 * [Пятое собрание](https://github.com/PO-31/QtReports/wiki/5_12.03.2019) (12.03.2019)
 * [Шестое собрание](https://github.com/PO-31/QtReports/wiki/6_15.03.2019) (15.03.2019)
 * [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/7_22.03.2019) (22.03.2019)
+* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/8_26.03.2019) (26.03.2019)
 
 
 
