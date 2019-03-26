@@ -173,11 +173,14 @@
 * Помощь в решении возникающих проблем при использовании стороннего ПО.
 
 ### Собрания команды
-* [Первое собрание](https://github.com/PO-31/QtReports/wiki/1)-12.02.2019) (12.02.2019)
-* [Второе собрание](https://github.com/PO-31/QtReports/wiki/2)-15.02.2019) (15.02.2019)
-* [Третье собрание](https://github.com/PO-31/QtReports/wiki/3)-22.02.2019) (22.02.2019)
-* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/4)-28.02.2019) (28.02.2019)
-* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/5)-12.03.2019) (12.03.2019)
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/1_12.02.2019) (12.02.2019)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/2_15.02.2019) (15.02.2019)
+* [Третье собрание](https://github.com/PO-31/QtReports/wiki/3_22.02.2019) (22.02.2019)
+* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/4_28.02.2019) (28.02.2019)
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/5_12.03.2019) (12.03.2019)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/6_15.03.2019) (15.03.2019)
+* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/7_22.03.2019) (22.03.2019)
+
 
 
 </details>
