@@ -31,4 +31,4 @@
 ### Родительский элемент
 
 ### Дочерние элементы
-<[staticText](https://github.com/PO-31/QtReports/wiki/tag_TextField)>
+<[textField](https://github.com/PO-31/QtReports/wiki/tag_TextField)>
