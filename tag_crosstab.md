@@ -18,40 +18,34 @@
 
 ## Пример использования
 
-       <crosstab columnBreakOffset="40" ignoreWidth="false">
-			<reportElement mode="Opaque" x="0" y="0" width="1560" height="10" backcolor="#FEFFFF" uuid="261e4a5e-10ff-4206-be94-2147125a3514"/>
-			<rowGroup name="pYear" width="1">
-				<crosstabRowHeader>
-					<cellContents backcolor="#FF3300" mode="Opaque"/>
-				</crosstabRowHeader>
-				<crosstabTotalRowHeader>
-					<cellContents/>
-				</crosstabTotalRowHeader>
-			</rowGroup>
-			<columnGroup name="metric_month" height="0">
-				<crosstabColumnHeader>
-					<cellContents/>
-				</crosstabColumnHeader>
-				<crosstabTotalColumnHeader>
-					<cellContents/>
-				</crosstabTotalColumnHeader>
-			</columnGroup>
-			<crosstabCell width="90" height="25">
-				<cellContents backcolor="#FFFF00" mode="Opaque">
-					<box topPadding="0" leftPadding="0" bottomPadding="0" rightPadding="0">
-						<pen lineWidth="1.0" lineColor="#00FF00"/>
-					</box>
-					<textField>
-						<reportElement mode="Transparent" x="0" y="0" width="90" height="25" isRemoveLineWhenBlank="true" uuid="9a7e8651-3afe-4dec-8c3b-998247423da8">
-							<printWhenExpression><![CDATA[Boolean.FALSE]]></printWhenExpression>
-						</reportElement>
-						<textFieldExpression><![CDATA["blah"]]></textFieldExpression>
-					</textField>
-				</cellContents>
-			</crosstabCell>
-		</crosstab>
-
-## Связанные теги
-
-### Дочерние элементы:
-<[textField](https://github.com/PO-31/QtReports/wiki/tag_TextField)>
+       <crosstab>
+	<reportElement x="200" y="0" width="360" height="60"/>
+	<rowGroup name="dep_name" width="130">
+		<crosstabRowHeader>
+			<cellContents>
+				<textField>
+					<reportElement x="0" y="0" width="130" height="20"/>
+					<textFieldExpression><![CDATA[$F{dep_name}]]></textFieldExpression>
+				</textField>
+			</cellContents>
+		</crosstabRowHeader>
+	</rowGroup>
+	<columnGroup name="group_name" height="20">
+		<crosstabColumnHeader>
+			<cellContents>
+				<textField>
+					<reportElement x="0" y="0" width="30" height="20"/>
+					<textFieldExpression><![CDATA[$F{group_name}]]></textFieldExpression>
+				</textField>
+			</cellContents>
+		</crosstabColumnHeader>
+	</columnGroup>
+	<crosstabCell width="30" height="20">
+		<cellContents>
+			<textField>
+				<reportElement x="0" y="0" width="30" height="20"/>
+				<textFieldExpression><![CDATA[$F{stud_name}]]></textFieldExpression>
+			</textField>
+		</cellContents>
+	</crosstabCell>
+</crosstab>
