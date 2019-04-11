@@ -24,11 +24,3 @@
 			</textField>
 		</band>
 	</summary>
-
-
-## Связанные теги
-
-### Родительский элемент
-
-### Дочерние элементы
-<[textField](https://github.com/PO-31/QtReports/wiki/tag_TextField)>
