@@ -18,7 +18,7 @@
 
 ## Пример использования
 
-       <crosstab>
+    <crosstab>
 	<reportElement x="200" y="0" width="360" height="60"/>
 	<rowGroup name="dep_name" width="130">
 		<crosstabRowHeader>
@@ -48,4 +48,4 @@
 			</textField>
 		</cellContents>
 	</crosstabCell>
-</crosstab>
+    </crosstab>
